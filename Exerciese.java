@@ -69,35 +69,35 @@ public class Exerciese {
 
     public static void main(String[] args){
       int[] arr = {2,4,2,5,7,5,3,11};
-//       int sum= sumOfAll(arr);
-//        System.out.println(sum);
-//        int max =maxEle(arr);
-//        System.out.println(max);
-//
-//        int [] oddN= oddNum(arr);
-//        for (int i = 0; i < oddN.length; i++) {
-//            System.out.print(oddN[i]+" ,");
-//        }
-//
+       int sum= sumOfAll(arr);
+        System.out.println(sum);
+        int max =maxEle(arr);
+        System.out.println(max);
 
-//        String name= "Piyush";
-//      String fullName=(name.concat("  kumar"));
-//        System.out.println("Before '"+fullName +" '");
-//        System.out.println(fullName.trim());
+        int [] oddN= oddNum(arr);
+        for (int i = 0; i < oddN.length; i++) {
+            System.out.print(oddN[i]+" ,");
+        }
 
-//        int [] duplic=duplicates(arr);
-//        for (int i = 0; i < duplic.length; i++) {
-//            System.out.println(duplic[i]);
-//        }
+
+        String name= "Piyush";
+      String fullName=(name.concat("  Singh"));
+        System.out.println("Before '"+fullName +" '");
+        System.out.println(fullName.trim());
+
+        int [] duplic=duplicates(arr);
+        for (int i = 0; i < duplic.length; i++) {
+            System.out.println(duplic[i]);
+        }
 
        printPattern();
 
-//        int num=2;
-//
-//        int resultsq=squareOfNu(num);
-//        System.out.println(resultsq);
-//        int resfac= findFac(num);
-//
-//        System.out.println(resfac);
+        int num=2;
+
+        int resultsq=squareOfNu(num);
+        System.out.println(resultsq);
+        int resfac= findFac(num);
+
+        System.out.println(resfac);
     }
 }
